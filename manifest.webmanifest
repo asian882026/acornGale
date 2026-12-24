@@ -1,0 +1,21 @@
+{
+  "name": "Acorn Gale",
+  "short_name": "Acorn Gale",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#4a1f45",
+  "theme_color": "#4a1f45",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
